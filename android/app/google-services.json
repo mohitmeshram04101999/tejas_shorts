@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "541736730839",
+    "project_id": "socialhook-b873e",
+    "storage_bucket": "socialhook-b873e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:541736730839:android:71055393e625f640a33092",
+        "android_client_info": {
+          "package_name": "com.socialhook.android"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "541736730839-7dgjb8hqhcau9so23tbe11fsdngoq8rs.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.socialhook.android",
+            "certificate_hash": "ea00eec8378d70a940df8fd6a532b9cd7a9b564b"
+          }
+        },
+        {
+          "client_id": "541736730839-fr4pa91upfqq2qvk9ujm8cuc0oq958i2.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.socialhook.android",
+            "certificate_hash": "53b4a0d25faea7526bb0dd40274784fa65018c92"
+          }
+        },
+        {
+          "client_id": "541736730839-1v8lnsu8vd9jl3ritdnjpv80o1ahg466.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCl340WkcXKVpUxRZn8MGoTwJJ3aK-udOo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "541736730839-1v8lnsu8vd9jl3ritdnjpv80o1ahg466.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
